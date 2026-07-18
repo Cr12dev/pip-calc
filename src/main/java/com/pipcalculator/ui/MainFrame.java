@@ -6,7 +6,7 @@ import java.awt.*;
 public class MainFrame extends JFrame {
 
     public MainFrame() {
-        setTitle("Pip Calculator");
+        setTitle("Pip Calculator by Cr12dev v1");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setSize(850, 500);
         setMinimumSize(new Dimension(700, 400));
