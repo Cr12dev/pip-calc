@@ -1,0 +1,9 @@
+services:
+  pip-calculator:
+    build: .
+    container_name: pip-calculator
+    environment:
+      - DISPLAY=${DISPLAY:-:0}
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro
+    network_mode: host
